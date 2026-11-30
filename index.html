@@ -5823,14 +5823,7 @@ const ONP5_LESSONS = [
     <p><b>triple negative型</b><br>ER・PgR・HER2のいずれも陰性<br>→ <b>化学療法</b>のみ</p>
     <p><b>化学療法</b><br>細胞分裂が活発な細胞を障害<br>→ 基本的に全てのタイプに効果</p>
     <p class="small muted">癌の増殖能・他の治療法の有効性・化学療法の副作用を考慮し優先順位を決める<br>サブタイプ：luminal・HER2-enriched・basal-like・normal cell-likeなど</p></section>` },
-  { id:'5-2', t:'乳がん治療に用いられる抗悪性腫瘍薬', sub:'トラスツズマブ・シクロホスファミド・ドキソルビシン', plan:['brc2','brc2','brc2','brc2','brc2'], body:()=>`
-    <section class="panel"><h3>〇 抗悪性腫瘍薬と副作用</h3>
-    ${ktbl([
-      [kdrug('トラスツズマブ','適応：HER2過剰発現の乳がん・胃がん'),'<b>心筋障害</b><br>インフュージョンリアクション<br>間質性肺炎・肺障害'],
-      [kdrug('シクロホスファミド','適応：乳がん・悪性リンパ腫'),'吐気<br><b>出血性膀胱炎</b><br><span class="small muted">常温で気化しやすい → 閉鎖式調製器具を用いる</span>'],
-      [kdrug('ドキソルビシン','適応：乳がん・悪性リンパ腫'),'<b>心筋障害</b><br><span class="small muted">総投与量500 mg/m²を超えるとリスク⬆</span><br><b>血管外漏出</b><br><span class="small muted">脱毛（多くは治療終了後半年〜1年で回復）<br>投与後、尿が赤くなることがある</span>']
-    ]).replace('tbl ktbl','tbl ktbl kw')}</section>` },
-  { id:'5-3', t:'ホルモン療法', sub:'GnRHアゴニスト・抗エストロゲン薬（タモキシフェン・フルベストラント）・アロマターゼ阻害薬', plan:['brc3','brc3','brc3','brc3','brc3'], body:()=>`
+  { id:'5-2', t:'ホルモン療法', sub:'GnRHアゴニスト・抗エストロゲン薬（タモキシフェン・フルベストラント）・アロマターゼ阻害薬', plan:['brc3','brc3','brc3','brc3','brc3'], body:()=>`
     <section class="panel"><h3>〇 ホルモン療法</h3>
     <p>乳癌の多く（約60〜70%）はホルモン受容体をもつ<br>→ エストロゲンで増殖</p>
     <p>ホルモン受容体陽性の乳癌<br>→ エストロゲンの作用を抑える<b>ホルモン療法</b></p>
@@ -5847,7 +5840,15 @@ const ONP5_LESSONS = [
     <p class="small muted">顔のほてり・発汗・のぼせ・肩こり</p>
     <p><span class="dg">タモキシフェン</span><br>子宮にはエストロゲン作用<br>→ <b>子宮体癌</b>のリスク⬆</p>
     <p class="small muted">リスク上昇より乳癌の抑制効果の方がはるかに大きい</p>
-    <p>アロマターゼ阻害薬<br>→ <b>骨粗鬆症</b></p></section>` }
+    <p>アロマターゼ阻害薬<br>→ <b>骨粗鬆症</b></p></section>` },
+  { id:'5-3', t:'分子標的薬・免疫チェックポイント阻害薬', wip:true, plan:[], body:()=>'' },
+  { id:'5-4', t:'乳がん治療に用いられる抗悪性腫瘍薬', sub:'トラスツズマブ・シクロホスファミド・ドキソルビシン', plan:['brc2','brc2','brc2','brc2','brc2'], body:()=>`
+    <section class="panel"><h3>〇 抗悪性腫瘍薬と副作用</h3>
+    ${ktbl([
+      [kdrug('トラスツズマブ','適応：HER2過剰発現の乳がん・胃がん'),'<b>心筋障害</b><br>インフュージョンリアクション<br>間質性肺炎・肺障害'],
+      [kdrug('シクロホスファミド','適応：乳がん・悪性リンパ腫'),'吐気<br><b>出血性膀胱炎</b><br><span class="small muted">常温で気化しやすい → 閉鎖式調製器具を用いる</span>'],
+      [kdrug('ドキソルビシン','適応：乳がん・悪性リンパ腫'),'<b>心筋障害</b><br><span class="small muted">総投与量500 mg/m²を超えるとリスク⬆</span><br><b>血管外漏出</b><br><span class="small muted">脱毛（多くは治療終了後半年〜1年で回復）<br>投与後、尿が赤くなることがある</span>']
+    ]).replace('tbl ktbl','tbl ktbl kw')}</section>` },
 ];
 const EBM_LESSONS = [
   { id:'2-1', t:'EBM', sub:'EBMのプロセス・エビデンスレベル', plan:['ebm','ebm','ebm','ebm','ebm'], body:()=>`
