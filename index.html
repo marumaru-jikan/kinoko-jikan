@@ -3878,6 +3878,8 @@ Object.assign(POOL, {
     ['抗真菌薬','トリアゾール系抗真菌薬はどれか？','ボリコナゾール',['ミコナゾール','エコナゾール','オキシコナゾール'],'イトラコナゾール・フルコナゾールなど'],
     ['抗真菌薬','フルコナゾールの分類は？','トリアゾール系',['イミダゾール系','アリルアミン系','ベンジルアミン系'],'C-14脱メチル酵素阻害'],
     ['抗真菌薬','ミコナゾールの分類は？','イミダゾール系',['トリアゾール系','アリルアミン系','ベンジルアミン系'],'C-14脱メチル酵素阻害'],
+    ['抗真菌薬','エルゴステロールと結合して細胞膜機能を障害するのは？','ポリエン系',['アミン系','アゾール系','キャンディン系'],'アムホテリシンB・ナイスタチン'],
+    ['抗真菌薬','ポリエン系抗真菌薬はどれか？','ナイスタチン',['テルビナフィン','フルコナゾール','ブテナフィン'],'アムホテリシンBも該当'],
   ],
   lpro:[
     ['前立腺の検査','直腸診で石様硬・表面不整の前立腺を触れたら疑うのは？','前立腺がん',['前立腺肥大症','前立腺炎','膀胱炎'],'肥大症は弾性硬・表面平滑'],
@@ -4725,7 +4727,7 @@ const AFG_LESSONS = [
       ['<b>細胞質内</b>','<b>核酸合成阻害</b><br><span class="small muted">例）</span><span class="dg">フルシトシン</span><br><b>細胞分裂阻害</b><br><span class="small muted">例）</span><span class="dg">グリセオフルビン</span>']
     ]).replace('tbl ktbl','tbl ktbl kw')}
     <p class="small muted">モルホリン系：ステロールΔ14-レダクターゼ・Δ8→Δ7-イソメラーゼを阻害</p></section>` },
-  { id:'2-2', t:'細胞膜合成阻害薬', sub:'アミン系・アゾール系', plan:['afg2','afg2','afg2','afg2','afg2'], body:()=>`
+  { id:'2-2', t:'細胞膜合成阻害薬', sub:'アミン系・アゾール系・ポリエン系', plan:['afg2','afg2','afg2','afg2','afg2'], body:()=>`
     <section class="panel"><h3>〇 アミン系</h3>
     <p>スクアレンエポキシダーゼ阻害<br>→ エルゴステロール合成阻害<br>→ 細胞膜合成阻害</p>
     ${ktbl([['<b>アリルアミン系</b>','<span class="dg">テルビナフィン</span>'],['<b>ベンジルアミン系</b>','<span class="dg">ブテナフィン</span>']]).replace('tbl ktbl','tbl ktbl kw')}
@@ -4734,7 +4736,10 @@ const AFG_LESSONS = [
     <p>C-14脱メチル酵素（P450）阻害<br>→ エルゴステロール合成阻害<br>→ 細胞膜合成阻害</p>
     ${ktbl([['<b>イミダゾール系</b>','<span class="dg">ミコナゾール</span><br><span class="dg">クロトリマゾール</span><br><span class="dg">エコナゾール</span><br><span class="dg">イソコナゾール</span><br><span class="dg">オキシコナゾール</span>'],['<b>トリアゾール系</b>','<span class="dg">イトラコナゾール</span><br><span class="dg">エフィナコナゾール</span><br><span class="dg">フルコナゾール</span><br><span class="dg">ボリコナゾール</span>']]).replace('tbl ktbl','tbl ktbl kw')}
     <p><b>覚え方</b></p>
-    <p class="gb">〜<u>コ</u>ナゾール<br>→ <u>C</u>-14脱メチル酵素阻害</p></section>` },
+    <p class="gb">〜<u>コ</u>ナゾール<br>→ <u>C</u>-14脱メチル酵素阻害</p></section>
+    <section class="panel"><h3>〇 細胞膜機能障害薬</h3>
+    <p>エルゴステロールと結合<br>→ 細胞膜機能障害</p>
+    ${ktbl([['<b>ポリエン系</b>','<span class="dg">アムホテリシンB</span><br><span class="dg">ナイスタチン</span>']]).replace('tbl ktbl','tbl ktbl kw')}</section>` },
 ];
 const ONC5_LESSONS = [
   { id:'5-1', t:'ホルモン療法', wip:true, plan:[], body:()=>'' },
