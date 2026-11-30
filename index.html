@@ -4006,6 +4006,14 @@ Object.assign(POOL, {
     ['その他の抗菌薬','感染性腸炎に用いる細胞膜機能障害薬は？','コリスチン',['ポリミキシンB','ダプトマイシン','リネゾリド'],'ポリミキシン系'],
     ['その他の抗菌薬','次のうち細胞膜機能障害薬はどれか？','ダプトマイシン',['バンコマイシン','リネゾリド','ホスホマイシン'],'他は細胞壁合成阻害薬・タンパク質合成阻害薬など'],
   ],
+  fas:[
+    ['葉酸合成阻害薬','スルホンアミド系（スルファメトキサゾール）の作用機序は？','PABAと競合拮抗し、ジヒドロプテロイン酸合成酵素を阻害',['ジヒドロ葉酸還元酵素を阻害','DNAジャイレースを阻害','リボソーム50Sに結合'],'→ テトラヒドロ葉酸（活性型葉酸）合成阻害'],
+    ['葉酸合成阻害薬','スルファメトキサゾールと競合拮抗する物質は？','PABA（p-アミノ安息香酸）',['ジヒドロ葉酸','テトラヒドロ葉酸','5-アミノサリチル酸'],'構造が似ている'],
+    ['葉酸合成阻害薬','トリメトプリムが阻害する酵素は？','ジヒドロ葉酸還元酵素',['ジヒドロプテロイン酸合成酵素','DNAジャイレース','トポイソメラーゼⅣ'],'メトトレキサートと作用点が同じ'],
+    ['葉酸合成阻害薬','ST合剤が有効な感染症は？','ニューモシスチス肺炎',['偽膜性大腸炎','クラミジア感染症','梅毒'],'尿路感染症にも用いる'],
+    ['葉酸合成阻害薬','サラゾスルファピリジンが腸内細菌で分解されて生じるものは？','5-アミノサリチル酸とスルファピリジン',['PABAとジヒドロ葉酸','テトラヒドロ葉酸とメトトレキサート','トリメトプリムとスルファメトキサゾール'],'5-ASAが潰瘍性大腸炎、スルファピリジンが関節リウマチに働く'],
+    ['葉酸合成阻害薬','葉酸合成阻害薬の副作用として重要なのは？','再生不良性貧血',['第Ⅷ脳神経障害','腱断裂','グレイ症候群'],'血液障害'],
+  ],
   lpro:[
     ['前立腺の検査','直腸診で石様硬・表面不整の前立腺を触れたら疑うのは？','前立腺がん',['前立腺肥大症','前立腺炎','膀胱炎'],'肥大症は弾性硬・表面平滑'],
     ['前立腺の検査','PSAの基準値は？','4.0 ng/mL以下',['10 ng/mL以下','1.0 ng/mL以下','40 ng/mL以下'],'4.0〜10はグレーゾーン'],
@@ -10018,7 +10026,21 @@ const OTH_LESSONS = [
     <p><b>・</b><span class="dg">ポリミキシンB</span><br>白血病治療時の腸管内殺菌</p>
     <p><b>・</b><span class="dg">コリスチン</span><br>感染性腸炎</p>
     <p><b>・</b><span class="dg">ダプトマイシン</span></p></section>` },
-  { id:'3-2', t:'葉酸合成阻害薬', wip:true, plan:[], body:()=>'' },
+  { id:'3-2', t:'葉酸合成阻害薬', sub:'ST合剤・サラゾスルファピリジン', plan:['fas','fas','fas','fas','fas'], body:()=>`
+    <section class="panel"><h3>〇 葉酸合成阻害薬</h3>
+    <p><b>・</b><span class="dg">スルファメトキサゾール</span><br><b>・</b><span class="dg">サラゾスルファピリジン</span><br><b>・</b><span class="dg">ST合剤</span>（<span class="dg">スルファメトキサゾール</span>・<span class="dg">トリメトプリム</span>）</p></section>
+    <section class="panel"><h3>〇 作用機序</h3>
+    <svg class="fig" viewBox="0 0 400 250" role="img" aria-label="葉酸合成の経路。PABAからジヒドロ葉酸が合成され、ジヒドロ葉酸がジヒドロ葉酸還元酵素でテトラヒドロ葉酸になる。スルファメトキサゾールはPABAと競合拮抗してジヒドロプテロイン酸合成酵素を阻害し、トリメトプリムはジヒドロ葉酸還元酵素を阻害する。" style="max-width:440px"><defs><marker id="fah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="190" y="6" width="140" height="40" rx="6"/><rect x="190" y="98" width="140" height="36" rx="6"/><rect x="190" y="186" width="140" height="48" rx="6"/><path d="M260 46V96" marker-end="url(#fah)"/><path d="M260 134V184" marker-end="url(#fah)"/><path d="M140 72H236"/><path d="M236 62V82"/><path d="M96 160H236"/><path d="M236 150V170"/></g><text x="260" y="26" text-anchor="middle" style="font-size:16px;font-weight:700" fill="currentColor">PABA</text><text x="260" y="40" text-anchor="middle" style="font-size:10px;" fill="currentColor">（p-アミノ安息香酸）</text><text x="260" y="121" text-anchor="middle" style="font-size:15px;font-weight:700" fill="currentColor">ジヒドロ葉酸</text><text x="260" y="206" text-anchor="middle" style="font-size:15px;font-weight:700" fill="currentColor">テトラヒドロ葉酸</text><text x="260" y="224" text-anchor="middle" style="font-size:11px;" fill="currentColor">（THF・活性型葉酸）</text><text x="268" y="68" text-anchor="start" style="font-size:11px;" fill="currentColor">ジヒドロプテロイン酸</text><text x="268" y="82" text-anchor="start" style="font-size:11px;" fill="currentColor">合成酵素</text><text x="268" y="156" text-anchor="start" style="font-size:11px;" fill="currentColor">ジヒドロ葉酸</text><text x="268" y="170" text-anchor="start" style="font-size:11px;" fill="currentColor">還元酵素</text><text x="4" y="66" text-anchor="start" style="font-size:12px;fill:#C0392B;font-weight:700" fill="currentColor">スルファメトキサゾール</text><text x="4" y="82" text-anchor="start" style="font-size:10px;" fill="currentColor">（PABAと競合拮抗）</text><text x="4" y="154" text-anchor="start" style="font-size:12px;fill:#C0392B;font-weight:700" fill="currentColor">トリメトプリム</text></svg>
+    <p><b>PABA</b>（p-アミノ安息香酸）と<b>競合拮抗</b><br>→ <b>ジヒドロプテロイン酸合成酵素</b>阻害<br>→ テトラヒドロ葉酸（活性型葉酸）合成阻害</p></section>
+    <section class="panel"><h3>〇 特徴</h3>
+    <p><b>・</b>タンパク質結合率大</p>
+    <p><b>・</b><span class="dg">サラゾスルファピリジン</span><br>→（腸内細菌）<br>　<b>スルファピリジン</b>：〈適応〉<b>関節リウマチ</b><br>　＋<br>　<b>5-アミノサリチル酸</b>：〈適応〉<b>潰瘍性大腸炎</b></p>
+    <p><b>・</b><span class="dg">ST合剤</span>：<b>ニューモシスチス肺炎</b>に有効</p>
+    <p class="small muted">尿路感染症</p>
+    <p><b>※</b><span class="dg">トリメトプリム</span>：<b>ジヒドロ葉酸還元酵素</b>阻害<br>→ テトラヒドロ葉酸合成阻害</p>
+    <p class="small muted">メトトレキサートと作用点が同じ</p></section>
+    <section class="panel"><h3>〇 副作用</h3>
+    <p><b>再生不良性貧血</b></p></section>` },
   { id:'3-3', t:'核酸合成阻害薬', wip:true, plan:[], body:()=>'' },
 ];
 const AFG_LESSONS = [
