@@ -3919,6 +3919,16 @@ Object.assign(POOL, {
     ['細胞壁合成阻害薬','グラム陽性菌・陰性菌ともに有効な第4世代セフェム系はどれか？','セフェピム',['セファゾリン','セフォチアム','セフジニル'],'セフピロムも第4世代'],
     ['細胞壁合成阻害薬','グラム陰性桿菌に対する作用の強さの順は？','第1世代＜第2世代＜第3世代',['第1世代＞第2世代＞第3世代','第2世代＞第1世代＞第3世代','世代間で差はない'],'陽性球菌はその逆'],
   ],
+  cwi3:[
+    ['細胞壁合成阻害薬','カルバペネム系との併用で、てんかん再発のおそれがある薬は？','バルプロ酸',['フェニトイン','カルバマゼピン','ラモトリギン'],'併用注意'],
+    ['細胞壁合成阻害薬','イミペネムを不活化する腎臓の酵素は？','DHP-I（デヒドロペプチダーゼ-I）',['β-ラクタマーゼ','CYP3A4','N-アセチルトランスフェラーゼ'],'分解物が腎毒性を起こす'],
+    ['細胞壁合成阻害薬','イミペネムと合剤で用いられる薬はどれか？','シラスタチン',['ベタミプロン','クラブラン酸','タゾバクタム'],'DHP-I阻害作用'],
+    ['細胞壁合成阻害薬','パニペネムと合剤で用いられる薬はどれか？','ベタミプロン',['シラスタチン','スルバクタム','プロベネシド'],'腎への移行を抑制'],
+    ['細胞壁合成阻害薬','単剤で使用されるカルバペネム系はどれか？','メロペネム',['イミペネム','パニペネム','どれも合剤'],'DHP-Iで不活化されない'],
+    ['細胞壁合成阻害薬','シラスタチンの作用は？','DHP-I阻害',['β-ラクタマーゼ阻害','PBP阻害','トランスペプチダーゼ阻害'],'イミペネムの腎毒性を軽減'],
+    ['細胞壁合成阻害薬','カルバペネム系に共通する特徴は？','β-ラクタマーゼ抵抗性',['β-ラクタマーゼ感受性','グラム陽性球菌のみに有効','経口剤のみ'],'～ペネム'],
+    ['細胞壁合成阻害薬','カルバペネム系でないのはどれか？','セフェピム',['イミペネム','パニペネム','メロペネム'],'第4世代セフェム系'],
+  ],
   lpro:[
     ['前立腺の検査','直腸診で石様硬・表面不整の前立腺を触れたら疑うのは？','前立腺がん',['前立腺肥大症','前立腺炎','膀胱炎'],'肥大症は弾性硬・表面平滑'],
     ['前立腺の検査','PSAの基準値は？','4.0 ng/mL以下',['10 ng/mL以下','1.0 ng/mL以下','40 ng/mL以下'],'4.0〜10はグレーゾーン'],
@@ -6311,6 +6321,189 @@ L 158.8 161.9
     <section class="panel"><h3>※ グラム陽性菌、グラム陰性菌に対する作用</h3>
     <p><b>①グラム陽性菌（球菌）</b><br>第1世代 ＞ 第2世代 ＞ 第3世代</p>
     <p><b>②グラム陰性菌（桿菌）</b><br>第1世代 ＜ 第2世代 ＜ 第3世代</p></section>` },
+  { id:'1-3', t:'β-ラクタム系（カルバペネム系）', sub:'カルバペネム系・DHP-I・合剤', plan:['cwi3','cwi3','cwi3','cwi3','cwi3'], body:()=>`
+    <section class="panel"><h3>〇 カルバペネム系</h3>
+    <p class="small muted">～ペネム</p>
+    <p><b>・併用注意</b></p>
+    <p><span class="dg">バルプロ酸</span><br>→ てんかん再発</p>
+    <p><b>・構造</b></p>
+    <svg class="fig" viewBox="0 0 340 220" role="img" aria-label="カルバペネム系の基本構造。β-ラクタム環と五員環が縮合し、五員環に二重結合とカルボキシ基をもつ。ペニシリン系の硫黄が炭素に置き換わっている。" style="max-width:340px">
+<!-- END OF HEADER -->
+<path class='bond-7 atom-7 atom-8' d='M 138.2,59.0 L 133.5,74.0 L 97.2,92.8 L 82.2,88.1 Z' style='fill:#FFCC7F;fill-rule:evenodd;fill-opacity:1;stroke:#FFCC7F;stroke-width:0.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-13 atom-7 atom-12' d='M 138.2,59.0 L 167.3,115.0 L 152.4,110.3 L 133.5,74.0 Z' style='fill:#FFCC7F;fill-rule:evenodd;fill-opacity:1;stroke:#FFCC7F;stroke-width:0.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-9 atom-8 atom-10' d='M 82.2,88.1 L 97.2,92.8 L 116.0,129.2 L 111.3,144.1 Z' style='fill:#FFCC7F;fill-rule:evenodd;fill-opacity:1;stroke:#FFCC7F;stroke-width:0.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='bond-11 atom-10 atom-12' d='M 152.4,110.3 L 167.3,115.0 L 111.3,144.1 L 116.0,129.2 Z' style='fill:#FFCC7F;fill-rule:evenodd;fill-opacity:1;stroke:#FFCC7F;stroke-width:0.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<ellipse cx='135.9' cy='66.5' rx='10.4' ry='10.4' class='atom-7'  style='fill:#FFCC7F;fill-rule:evenodd;stroke:#FFCC7F;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='89.7' cy='90.5' rx='10.4' ry='10.4' class='atom-8'  style='fill:#FFCC7F;fill-rule:evenodd;stroke:#FFCC7F;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='113.7' cy='136.6' rx='10.4' ry='10.4' class='atom-10'  style='fill:#FFCC7F;fill-rule:evenodd;stroke:#FFCC7F;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='159.8' cy='112.7' rx='10.4' ry='10.4' class='atom-12'  style='fill:#FFCC7F;fill-rule:evenodd;stroke:#FFCC7F;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 237.3,182.4 L 248.2,140.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 247.1,145.0 L 291.4,132.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 245.0,137.5 L 289.4,125.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 248.2,140.6 L 211.1,104.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 211.1,104.1 L 218.9,52.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 204.3,97.4 L 210.3,57.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 218.9,52.7 L 258.7,32.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-4 atom-6' d='M 218.9,52.7 L 172.4,29.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 172.4,29.5 L 135.9,66.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 135.9,66.5 L 89.7,90.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 89.7,90.5 L 46.5,76.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-8 atom-10' d='M 89.7,90.5 L 113.7,136.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 111.1,131.7 L 97.0,176.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 118.6,134.1 L 104.4,178.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-10 atom-12' d='M 113.7,136.6 L 153.0,116.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-12 atom-12 atom-3' d='M 166.7,111.5 L 211.1,104.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-12 atom-7' d='M 155.4,104.2 L 135.9,66.5' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 247.6,142.7 L 248.2,140.6 L 246.3,138.8' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 174.7,30.6 L 172.4,29.5 L 170.5,31.3' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 112.5,134.3 L 113.7,136.6 L 115.6,135.6' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-0' d='M 228.9 191.0
+Q 228.9 187.8, 230.5 185.9
+Q 232.1 184.1, 235.1 184.1
+Q 238.1 184.1, 239.7 185.9
+Q 241.3 187.8, 241.3 191.0
+Q 241.3 194.3, 239.7 196.2
+Q 238.1 198.0, 235.1 198.0
+Q 232.1 198.0, 230.5 196.2
+Q 228.9 194.3, 228.9 191.0
+M 235.1 196.5
+Q 237.2 196.5, 238.3 195.1
+Q 239.4 193.7, 239.4 191.0
+Q 239.4 188.4, 238.3 187.0
+Q 237.2 185.7, 235.1 185.7
+Q 233.1 185.7, 231.9 187.0
+Q 230.8 188.3, 230.8 191.0
+Q 230.8 193.7, 231.9 195.1
+Q 233.1 196.5, 235.1 196.5
+' fill='currentColor'/>
+<path class='atom-0' d='M 243.4 184.3
+L 245.2 184.3
+L 245.2 190.0
+L 252.1 190.0
+L 252.1 184.3
+L 254.0 184.3
+L 254.0 197.8
+L 252.1 197.8
+L 252.1 191.6
+L 245.2 191.6
+L 245.2 197.8
+L 243.4 197.8
+L 243.4 184.3
+' fill='currentColor'/>
+<path class='atom-2' d='M 292.1 126.8
+Q 292.1 123.6, 293.7 121.8
+Q 295.3 120.0, 298.3 120.0
+Q 301.3 120.0, 302.9 121.8
+Q 304.5 123.6, 304.5 126.8
+Q 304.5 130.1, 302.9 132.0
+Q 301.3 133.8, 298.3 133.8
+Q 295.3 133.8, 293.7 132.0
+Q 292.1 130.1, 292.1 126.8
+M 298.3 132.3
+Q 300.4 132.3, 301.5 130.9
+Q 302.6 129.5, 302.6 126.8
+Q 302.6 124.2, 301.5 122.8
+Q 300.4 121.5, 298.3 121.5
+Q 296.3 121.5, 295.1 122.8
+Q 294.0 124.2, 294.0 126.8
+Q 294.0 129.5, 295.1 130.9
+Q 296.3 132.3, 298.3 132.3
+' fill='currentColor'/>
+<path class='atom-5' d='M 267.7 35.5
+L 264.4 30.0
+L 264.4 30.0
+L 262.2 30.0
+L 262.2 35.5
+L 260.4 35.5
+L 260.4 22.0
+L 264.4 22.0
+Q 266.7 22.0, 267.8 23.0
+Q 269.0 24.1, 269.0 26.0
+Q 269.0 27.4, 268.3 28.4
+Q 267.6 29.3, 266.3 29.7
+L 269.7 35.5
+L 267.7 35.5
+M 262.2 28.4
+L 264.4 28.4
+Q 265.7 28.4, 266.4 27.8
+Q 267.1 27.2, 267.1 26.0
+Q 267.1 24.8, 266.4 24.2
+Q 265.7 23.5, 264.4 23.5
+L 262.2 23.5
+L 262.2 28.4
+' fill='currentColor'/>
+<path class='atom-9' d='M 42.8 81.5
+L 39.5 76.0
+L 39.5 76.0
+L 37.3 76.0
+L 37.3 81.5
+L 35.5 81.5
+L 35.5 68.0
+L 39.5 68.0
+Q 41.8 68.0, 42.9 69.1
+Q 44.1 70.1, 44.1 72.0
+Q 44.1 73.4, 43.4 74.4
+Q 42.7 75.4, 41.4 75.7
+L 44.8 81.5
+L 42.8 81.5
+M 37.3 74.5
+L 39.5 74.5
+Q 40.8 74.5, 41.5 73.8
+Q 42.2 73.2, 42.2 72.0
+Q 42.2 70.8, 41.5 70.2
+Q 40.8 69.6, 39.5 69.6
+L 37.3 69.6
+L 37.3 74.5
+' fill='currentColor'/>
+<path class='atom-11' d='M 91.8 186.3
+Q 91.8 183.0, 93.4 181.2
+Q 95.0 179.4, 98.0 179.4
+Q 101.0 179.4, 102.6 181.2
+Q 104.2 183.0, 104.2 186.3
+Q 104.2 189.5, 102.6 191.4
+Q 100.9 193.3, 98.0 193.3
+Q 95.0 193.3, 93.4 191.4
+Q 91.8 189.6, 91.8 186.3
+M 98.0 191.7
+Q 100.0 191.7, 101.2 190.4
+Q 102.3 189.0, 102.3 186.3
+Q 102.3 183.6, 101.2 182.3
+Q 100.0 180.9, 98.0 180.9
+Q 95.9 180.9, 94.8 182.3
+Q 93.7 183.6, 93.7 186.3
+Q 93.7 189.0, 94.8 190.4
+Q 95.9 191.7, 98.0 191.7
+' fill='currentColor'/>
+<path class='atom-12' d='M 156.8 105.9
+L 161.3 113.1
+Q 161.7 113.8, 162.4 115.1
+Q 163.1 116.3, 163.2 116.4
+L 163.2 105.9
+L 165.0 105.9
+L 165.0 119.4
+L 163.1 119.4
+L 158.4 111.6
+Q 157.8 110.7, 157.2 109.6
+Q 156.6 108.6, 156.5 108.3
+L 156.5 119.4
+L 154.7 119.4
+L 154.7 105.9
+L 156.8 105.9
+' fill='currentColor'/>
+<text x="118" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">β-ラクタム環</text><text x="172" y="88" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor">五員環</text></svg>
+
+    <p><b>・特徴</b></p>
+    <p>β-ラクタマーゼ<b>抵抗性</b></p></section>
+    <section class="panel"><h3>〇 カルバペネム系抗菌薬</h3>
+    <p><b>・</b><span class="dg">イミペネム</span></p>
+    <p>腎臓において<b>DHP</b>（デヒドロペプチダーゼ）-Iで不活化され、その分解物により<b>腎毒性</b>を起こす<br>→ DHP-I阻害作用をもつ<span class="dg">シラスタチン</span>との<b>合剤</b>で用いる</p>
+    <p class="small muted">腎毒性：起こりにくい</p>
+    <div style="height:1.4em"></div>
+    <p><b>・</b><span class="dg">パニペネム</span></p>
+    <p>腎臓へ移行後、<b>腎毒性</b>を示す<br>→ 腎への移行を抑制する<span class="dg">ベタミプロン</span>との<b>合剤</b>で用いる</p>
+    <div style="height:1.4em"></div>
+    <p><b>・</b><span class="dg">メロペネム</span></p>
+    <p><b>DHP-Iで不活化されない</b>ため、<b>単剤</b>で使用される</p></section>` },
 ];
 const AFG_LESSONS = [
   { id:'2-1', t:'抗真菌薬の作用点', sub:'細胞壁・細胞膜（エルゴステロール）・細胞質', plan:['afg','afg','afg','afg','afg'], body:()=>`
