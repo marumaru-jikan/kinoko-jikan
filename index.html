@@ -3852,6 +3852,19 @@ Object.assign(POOL, {
     ['抗真菌薬','アゾール系抗真菌薬はどれか？','イトラコナゾール',['テルビナフィン','ミカファンギン','フルシトシン'],'〜ナゾール'],
     ['抗真菌薬','細胞膜機能障害薬はどれか？','ナイスタチン',['ブテナフィン','フルコナゾール','グリセオフルビン'],'アムホテリシンBも該当'],
   ],
+  fgi:[
+    ['真菌感染症','表在性真菌症の治療で多い投与経路は？','外用',['静注','吸入','坐剤'],'内服もあり'],
+    ['真菌感染症','深在性真菌症で用いられる投与経路は？','内服・静注',['外用のみ','点眼のみ','貼付のみ'],'臓器・血液に感染'],
+    ['真菌感染症','深在性真菌症が起こりやすいのは？','易感染性宿主',['健康な小児','運動習慣のある成人','ワクチン接種者'],'日和見感染'],
+    ['真菌感染症','カンジダ血症に用いられる薬は？','ミカファンギン',['テルビナフィン','ST合剤','ペンタミジン'],'フルコナゾール・アムホテリシンBも'],
+    ['真菌感染症','肺アスペルギルス症に用いられる薬は？','ボリコナゾール',['ST合剤','テルビナフィン','ペンタミジン'],'アムホテリシンB・ミカファンギンなども'],
+    ['真菌感染症','クリプトコッカス症が進展しやすい病型は？','髄膜炎',['心内膜炎','腎盂腎炎','関節炎'],'鳥（ハト）の糞に含まれる菌を吸入'],
+    ['真菌感染症','クリプトコッカス髄膜炎に併用される組み合わせは？','アムホテリシンB＋フルシトシン',['ボリコナゾール＋ミカファンギン','ST合剤＋ペンタミジン','テルビナフィン＋イトラコナゾール'],'軽症ではフルコナゾール'],
+    ['真菌感染症','ニューモシスチス肺炎の原因微生物は？','真菌',['細菌','ウイルス','原虫'],'Pneumocystis jirovecii'],
+    ['真菌感染症','ニューモシスチス肺炎の第一選択薬は？','ST合剤',['ボリコナゾール','ミカファンギン','テルビナフィン'],'予防にも用いる'],
+    ['真菌感染症','白癬の原因菌は？','皮膚糸状菌',['カンジダ','クリプトコッカス','アスペルギルス'],'角質のケラチンに感染'],
+    ['真菌感染症','爪白癬の内服に用いられる薬は？','テルビナフィン',['ナイスタチン','ミカファンギン','フルシトシン'],'イトラコナゾール・ホスラブコナゾールも'],
+  ],
   lpro:[
     ['前立腺の検査','直腸診で石様硬・表面不整の前立腺を触れたら疑うのは？','前立腺がん',['前立腺肥大症','前立腺炎','膀胱炎'],'肥大症は弾性硬・表面平滑'],
     ['前立腺の検査','PSAの基準値は？','4.0 ng/mL以下',['10 ng/mL以下','1.0 ng/mL以下','40 ng/mL以下'],'4.0〜10はグレーゾーン'],
@@ -4665,6 +4678,20 @@ const KKR_LESSONS = [
 ];
 const FGI_LESSONS = [
   { id:'1-1', lid:'1-1', col:true, ref:{ c:'bio', s:'微生物学', u:'微生物' }, t:'真菌とは', sub:'生物・7 微生物学・3章 真菌・3-1 真菌', plan:[], body:()=>'' },
+  { id:'1-2', t:'真菌感染症', sub:'表在性・深在性／カンジダ・アスペルギルス・クリプトコッカス・ニューモシスチス・白癬', plan:['fgi','fgi','fgi','fgi','fgi'], body:()=>`
+    <section class="panel"><h3>〇 表在性真菌症・深在性真菌症</h3>
+    ${ktbl([['<b>表在性</b>','皮膚・爪・毛髪などに感染<br>例）白癬・カンジダ<br>→ <b>外用</b>が多い<span class="small muted">（内服もあり）</span>'],['<b>深在性</b>','臓器（肺・肝臓）・血液に感染<br>例）カンジダ・アスペルギルス<br>→ <b>内服・静注</b><br><span class="small muted">易感染性宿主（日和見感染）に多い</span>']]).replace('tbl ktbl','tbl ktbl kw')}
+    <p class="small muted">真菌：カビ・キノコなど</p></section>
+    <section class="panel"><h3>〇 カンジダ症</h3>
+    ${ktbl([['<b>説明</b>','常在菌の<i>Candida</i>が増殖する日和見感染<br>口腔・食道・腟・血液（カンジダ血症）など<br><span class="small muted">抗菌薬の長期使用・免疫抑制・カテーテル留置がリスク</span>'],['<b>治療</b>','口腔・腟：局所投与<br><span class="small muted">例）</span><span class="dg">ミコナゾール</span><span class="small muted">・</span><span class="dg">ナイスタチン</span><br>食道・深在性：<span class="dg">フルコナゾール</span><br>カンジダ血症：<span class="dg">ミカファンギン</span><span class="small muted">・</span><span class="dg">アムホテリシンB</span>']]).replace('tbl ktbl','tbl ktbl kw')}</section>
+    <section class="panel"><h3>〇 肺アスペルギルス症</h3>
+    ${ktbl([['<b>説明</b>','<i>Aspergillus</i>の胞子を吸入して肺に感染<br>好中球減少・免疫抑制で<b>侵襲性</b>⬆<br><span class="small muted">肺の空洞に菌球をつくる：アスペルギローマ</span>'],['<b>治療</b>','<span class="dg">ボリコナゾール</span><br><span class="small muted">その他）</span><span class="dg">アムホテリシンB</span><span class="small muted">・</span><span class="dg">ミカファンギン</span><span class="small muted">・</span><span class="dg">イトラコナゾール</span>']]).replace('tbl ktbl','tbl ktbl kw')}</section>
+    <section class="panel"><h3>〇 クリプトコッカス症</h3>
+    ${ktbl([['<b>説明</b>','<i>Cryptococcus</i>：鳥（ハト）の糞に含まれる菌を吸入して肺に感染<br>免疫低下で<b>髄膜炎</b>に進展'],['<b>治療</b>','<span class="dg">アムホテリシンB</span><span class="small muted">＋</span><span class="dg">フルシトシン</span><br><span class="small muted">軽症）</span><span class="dg">フルコナゾール</span>']]).replace('tbl ktbl','tbl ktbl kw')}</section>
+    <section class="panel"><h3>〇 ニューモシスチス肺炎</h3>
+    ${ktbl([['<b>説明</b>','<i>Pneumocystis jirovecii</i>（真菌）による肺炎<br>HIV・免疫抑制薬使用で発症<br>乾性咳嗽・呼吸困難・低酸素血症'],['<b>治療</b>','<span class="dg">ST合剤</span><br><span class="small muted">代替）</span><span class="dg">ペンタミジン</span><span class="small muted">・</span><span class="dg">アトバコン</span><br><span class="small muted">予防にも</span><span class="dg">ST合剤</span>']]).replace('tbl ktbl','tbl ktbl kw')}</section>
+    <section class="panel"><h3>〇 白癬</h3>
+    ${ktbl([['<b>説明</b>','皮膚糸状菌（<i>Trichophyton</i>）が角質のケラチンに感染<br>足白癬（水虫）・爪白癬・体部白癬など'],['<b>治療</b>','外用：<span class="dg">ラノコナゾール</span><span class="small muted">・</span><span class="dg">テルビナフィン</span><span class="small muted">・</span><span class="dg">ブテナフィン</span><span class="small muted">など</span><br>爪白癬・角質増殖型：内服<br><span class="small muted">例）</span><span class="dg">テルビナフィン</span><span class="small muted">・</span><span class="dg">イトラコナゾール</span><span class="small muted">・</span><span class="dg">ホスラブコナゾール</span>']]).replace('tbl ktbl','tbl ktbl kw')}</section>` },
 ];
 const AFG_LESSONS = [
   { id:'2-1', t:'抗真菌薬の作用点', sub:'細胞壁・細胞膜（エルゴステロール）・細胞質', plan:['afg','afg','afg','afg','afg'], body:()=>`
