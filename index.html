@@ -4033,6 +4033,18 @@ Object.assign(POOL, {
     ['食品の変敗','殺菌料として用いられるものは？','過酸化水素',['ソルビン酸','プロピオン酸','ナイシン'],'ソルビン酸などは保存料（静菌）'],
     ['食品の変敗','くん煙で食品の保存性が高まる理由は？','ホルムアルデヒドや有機酸の殺菌・静菌作用',['水分活性が上昇するため','pHが上昇するため','酵素が活性化するため'],'くん煙'],
   ],
+  fhr:[
+    ['食品の変敗','アミノ酸の脱炭酸反応で生じるものは？','腐敗アミンと二酸化炭素',['α-ケト酸とアンモニア','スカトールとインドール','硫化水素とエチルメルカプタン'],'腐敗アミン ＋ CO₂'],
+    ['食品の変敗','ヒスチジンの脱炭酸で生じる腐敗アミンは？','ヒスタミン',['チラミン','トリプタミン','カダベリン'],'アレルギー様食中毒の原因'],
+    ['食品の変敗','チロシンから生じる腐敗アミンは？','チラミン',['ヒスタミン','アグマチン','フェネチルアミン'],'血圧上昇などの作用'],
+    ['食品の変敗','リジンから生じる腐敗アミンは？','カダベリン',['アグマチン','トリプタミン','ヒスタミン'],'隣人（リジン）と語る（カダベリン）'],
+    ['食品の変敗','アルギニンから生じる腐敗アミンは？','アグマチン',['カダベリン','チラミン','ヒスタミン'],'ア→アグマチン'],
+    ['食品の変敗','アミノ酸の脱アミノ反応で生じるものは？','α-ケト酸とアンモニア',['腐敗アミンとCO₂','スカトールとCO₂','硫化水素と二酸化炭素'],'脱アミノ'],
+    ['食品の変敗','トリプトファンの分解で生じる便臭の原因物質は？','スカトール',['インドールのみ','トリメチルアミン','エチルメルカプタン'],'さらにインドールが生じる'],
+    ['食品の変敗','システインの分解で生じる、硫黄臭の原因物質は？','硫化水素',['トリメチルアミン','ヒスタミン','スカトール'],'エチルメルカプタンも生じる'],
+    ['食品の変敗','魚の腐敗臭の原因となる物質は？','トリメチルアミン',['トリメチルアミンオキシド','ヒスタミン','カダベリン'],'トリメチルアミンオキシドが還元されて生じる'],
+    ['食品の変敗','腐敗の識別法として測定されるものは？','ヒスタミン・トリメチルアミン・生菌数',['pHのみ','水分活性のみ','過酸化物価のみ'],'識別法'],
+  ],
   lpro:[
     ['前立腺の検査','直腸診で石様硬・表面不整の前立腺を触れたら疑うのは？','前立腺がん',['前立腺肥大症','前立腺炎','膀胱炎'],'肥大症は弾性硬・表面平滑'],
     ['前立腺の検査','PSAの基準値は？','4.0 ng/mL以下',['10 ng/mL以下','1.0 ng/mL以下','40 ng/mL以下'],'4.0〜10はグレーゾーン'],
@@ -10320,6 +10332,293 @@ const FSP_LESSONS = [
     <p><b>・脂質の過酸化</b></p>
     <p>① <b>トリアシルグリセロールの加水分解</b><br>　遊離脂肪酸（RH）の発生</p>
     <p>② <b>不飽和脂肪酸の酸化</b>（酸敗）<br>　二重結合に挟まれた<b>活性メチレン基</b>が酸化される（水素が引き抜かれる）</p></section>` },
+  { id:'1-2', t:'腐敗', sub:'腐敗反応・腐敗アミン・識別法', plan:['fhr','fhr','fhr','fhr','fhr'], body:()=>`
+    <section class="panel"><h3>〇 腐敗反応</h3>
+    <p><b>① アミノ酸の脱炭酸反応</b></p>
+    <p>アミノ酸 → 腐敗アミン ＋ CO₂（<b>脱炭酸</b>）</p>
+    <svg class="fig" viewBox="0 0 390 130" role="img" aria-label="アミノ酸の脱炭酸反応。アミノ酸が腐敗アミンと二酸化炭素になる" style="max-width:420px"><defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6"><text stroke="none" x="14" y="66" text-anchor="start" style="font-size:15px" fill="currentColor">H₂N</text><path d="M48 60H58"/><text stroke="none" x="66" y="66" text-anchor="middle" style="font-size:15px" fill="currentColor">C</text><path d="M74 60H84"/><text stroke="none" x="86" y="66" text-anchor="start" style="font-size:15px" fill="currentColor">COOH</text><text stroke="none" x="66" y="26" text-anchor="middle" style="font-size:15px" fill="currentColor">R</text><path d="M66 34V48"/><text stroke="none" x="66" y="96" text-anchor="middle" style="font-size:15px" fill="currentColor">H</text><path d="M66 72V82"/><path d="M140 60H188" marker-end="url(#a1)"/><text stroke="none" x="164" y="48" text-anchor="middle" style="font-size:12px;font-weight:700" fill="currentColor">脱炭酸</text><text stroke="none" x="218" y="66" text-anchor="start" style="font-size:15px" fill="currentColor">H₂N</text><path d="M248 60H258"/><text stroke="none" x="266" y="66" text-anchor="middle" style="font-size:15px" fill="currentColor">C</text><path d="M274 60H284"/><text stroke="none" x="286" y="66" text-anchor="start" style="font-size:15px" fill="currentColor">H</text><text stroke="none" x="266" y="26" text-anchor="middle" style="font-size:15px" fill="currentColor">R</text><path d="M266 34V48"/><text stroke="none" x="266" y="96" text-anchor="middle" style="font-size:15px" fill="currentColor">H</text><path d="M266 72V82"/><text stroke="none" x="312" y="66" text-anchor="start" style="font-size:15px" fill="currentColor">＋ CO₂</text></g><text stroke="none" x="66" y="122" text-anchor="middle" style="font-size:13px" fill="currentColor">アミノ酸</text><text stroke="none" x="266" y="122" text-anchor="middle" style="font-size:13px" fill="currentColor">腐敗アミン</text></svg>
+    <p><b>・</b><span class="mk">ヒス</span>チジン → <span class="mk">ヒス</span>タミン<br><b>・</b><span class="mk">チロ</span>シン → <span class="mk">チラ</span>ミン<br><b>・</b><span class="mk">トリプト</span>ファン → <span class="mk">トリプタ</span>ミン<br><b>・</b><span class="mk">ア</span>ルギニン → <span class="mk">ア</span>グマチン<br><b>・</b><span class="mk">フェニ</span>ルアラニン → <span class="mk">フェネ</span>チルアミン<br><b>・</b>リジン → カダベリン</p>
+    <p><b>覚え方</b></p>
+    <img class="goro-img" src="goro/kadaverin.png" alt="腐敗アミン（リジン）の覚え方。隣人と語る。隣人＝リジン、語る＝カダベリン">
+    <p><b>② アミノ酸の脱アミノ化</b></p>
+    <svg class="fig" viewBox="0 0 390 140" role="img" aria-label="アミノ酸の脱アミノ反応。アミノ酸がα-ケト酸とアンモニアになる" style="max-width:420px"><defs><marker id="b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6"><text stroke="none" x="14" y="76" text-anchor="start" style="font-size:15px" fill="currentColor">H₂N</text><path d="M48 70H58"/><text stroke="none" x="66" y="76" text-anchor="middle" style="font-size:15px" fill="currentColor">C</text><path d="M74 70H84"/><text stroke="none" x="86" y="76" text-anchor="start" style="font-size:15px" fill="currentColor">COOH</text><text stroke="none" x="66" y="36" text-anchor="middle" style="font-size:15px" fill="currentColor">R</text><path d="M66 44V58"/><text stroke="none" x="66" y="106" text-anchor="middle" style="font-size:15px" fill="currentColor">H</text><path d="M66 82V92"/><path d="M140 70H180" marker-end="url(#b1)"/><text stroke="none" x="160" y="58" text-anchor="middle" style="font-size:12px;font-weight:700" fill="currentColor">脱アミノ</text><text stroke="none" x="190" y="76" text-anchor="start" style="font-size:15px" fill="currentColor">R</text><path d="M204 70H212"/><text stroke="none" x="220" y="76" text-anchor="middle" style="font-size:15px" fill="currentColor">C</text><path d="M228 70H236"/><text stroke="none" x="244" y="76" text-anchor="middle" style="font-size:15px" fill="currentColor">C</text><path d="M252 70H258"/><text stroke="none" x="260" y="76" text-anchor="start" style="font-size:15px" fill="currentColor">OH</text><path d="M218 62V44M222 62V44"/><text stroke="none" x="220" y="38" text-anchor="middle" style="font-size:15px" fill="currentColor">O</text><path d="M242 62V44M246 62V44"/><text stroke="none" x="244" y="38" text-anchor="middle" style="font-size:15px" fill="currentColor">O</text><text stroke="none" x="300" y="76" text-anchor="start" style="font-size:15px" fill="currentColor">＋ NH₃</text></g><text stroke="none" x="66" y="128" text-anchor="middle" style="font-size:13px" fill="currentColor">アミノ酸</text><text stroke="none" x="240" y="104" text-anchor="middle" style="font-size:13px" fill="currentColor">α-ケト酸</text><text stroke="none" x="322" y="104" text-anchor="middle" style="font-size:13px" fill="currentColor">アンモニア</text></svg>
+    <p><b>③ トリプトファンの分解</b></p>
+    <svg class="fig" viewBox="0 0 380 374" role="img" aria-label="トリプトファンの分解。トリプトファンがスカトール（便臭）、二酸化炭素、アンモニアになり、さらにインドールになる" style="max-width:400px"><defs><marker id="c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><svg x="0" y="0" width="175" height="138" viewBox="0 0 190 150">
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 100.9,102.1 L 119.6,91.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 119.6,91.4 L 119.7,64.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 119.7,64.0 L 96.0,50.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 96.0,50.3 L 93.2,23.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 91.7,47.7 L 89.5,26.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 93.2,23.1 L 71.4,18.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 62.9,23.6 L 52.8,41.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 52.8,41.0 L 26.0,46.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 51.3,45.5 L 29.2,50.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 26.0,46.6 L 17.5,72.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 17.5,72.6 L 35.8,93.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 22.1,71.6 L 37.2,88.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-9 atom-10' d='M 35.8,93.0 L 62.5,87.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 62.5,87.3 L 71.0,61.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 59.4,83.8 L 66.4,62.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-1 atom-12' d='M 119.6,91.4 L 143.3,105.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-12 atom-12 atom-13' d='M 143.3,107.5 L 162.2,96.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-12 atom-12 atom-13' d='M 141.2,103.9 L 160.2,93.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-12 atom-14' d='M 143.3,105.1 L 143.2,126.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-11 atom-3' d='M 71.0,61.4 L 96.0,50.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-11 atom-6' d='M 71.0,61.4 L 52.8,41.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 119.7,65.4 L 119.7,64.0 L 118.5,63.3' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 93.4,24.4 L 93.2,23.1 L 92.2,22.8' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 27.3,46.3 L 26.0,46.6 L 25.6,47.9' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 17.9,71.3 L 17.5,72.6 L 18.4,73.6' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 34.8,92.0 L 35.8,93.0 L 37.1,92.7' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 61.2,87.6 L 62.5,87.3 L 62.9,86.0' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 142.1,104.4 L 143.3,105.1 L 143.3,106.2' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-0' d='M 75.4 99.7
+L 76.8 99.7
+L 76.8 104.2
+L 82.2 104.2
+L 82.2 99.7
+L 83.7 99.7
+L 83.7 110.3
+L 82.2 110.3
+L 82.2 105.4
+L 76.8 105.4
+L 76.8 110.3
+L 75.4 110.3
+L 75.4 99.7
+' fill='#000000'/>
+<path class='atom-0' d='M 85.8 109.9
+Q 86.0 109.3, 86.7 108.9
+Q 87.3 108.5, 88.1 108.5
+Q 89.2 108.5, 89.8 109.1
+Q 90.4 109.7, 90.4 110.7
+Q 90.4 111.7, 89.6 112.7
+Q 88.8 113.7, 87.2 114.8
+L 90.5 114.8
+L 90.5 115.6
+L 85.8 115.6
+L 85.8 115.0
+Q 87.1 114.0, 87.8 113.3
+Q 88.6 112.7, 89.0 112.0
+Q 89.4 111.4, 89.4 110.8
+Q 89.4 110.1, 89.0 109.7
+Q 88.7 109.3, 88.1 109.3
+Q 87.6 109.3, 87.2 109.6
+Q 86.8 109.8, 86.5 110.3
+L 85.8 109.9
+' fill='#000000'/>
+<path class='atom-0' d='M 93.6 99.7
+L 97.1 105.3
+Q 97.4 105.9, 98.0 106.9
+Q 98.5 107.9, 98.5 107.9
+L 98.5 99.7
+L 100.0 99.7
+L 100.0 110.3
+L 98.5 110.3
+L 94.7 104.1
+Q 94.3 103.4, 93.8 102.6
+Q 93.4 101.8, 93.3 101.5
+L 93.3 110.3
+L 91.9 110.3
+L 91.9 99.7
+L 93.6 99.7
+' fill='#000000'/>
+<path class='atom-5' d='M 52.0 12.0
+L 53.5 12.0
+L 53.5 16.5
+L 58.9 16.5
+L 58.9 12.0
+L 60.4 12.0
+L 60.4 22.7
+L 58.9 22.7
+L 58.9 17.7
+L 53.5 17.7
+L 53.5 22.7
+L 52.0 22.7
+L 52.0 12.0
+' fill='#000000'/>
+<path class='atom-5' d='M 64.2 12.0
+L 67.6 17.6
+Q 68.0 18.2, 68.5 19.2
+Q 69.1 20.2, 69.1 20.3
+L 69.1 12.0
+L 70.5 12.0
+L 70.5 22.7
+L 69.1 22.7
+L 65.3 16.5
+Q 64.9 15.8, 64.4 14.9
+Q 64.0 14.1, 63.9 13.9
+L 63.9 22.7
+L 62.5 22.7
+L 62.5 12.0
+L 64.2 12.0
+' fill='#000000'/>
+<path class='atom-13' d='M 162.1 91.5
+Q 162.1 88.9, 163.4 87.5
+Q 164.7 86.1, 167.0 86.1
+Q 169.4 86.1, 170.6 87.5
+Q 171.9 88.9, 171.9 91.5
+Q 171.9 94.1, 170.6 95.6
+Q 169.3 97.0, 167.0 97.0
+Q 164.7 97.0, 163.4 95.6
+Q 162.1 94.1, 162.1 91.5
+M 167.0 95.8
+Q 168.6 95.8, 169.5 94.7
+Q 170.4 93.6, 170.4 91.5
+Q 170.4 89.4, 169.5 88.4
+Q 168.6 87.3, 167.0 87.3
+Q 165.4 87.3, 164.5 88.3
+Q 163.6 89.4, 163.6 91.5
+Q 163.6 93.7, 164.5 94.7
+Q 165.4 95.8, 167.0 95.8
+' fill='#000000'/>
+<path class='atom-14' d='M 138.3 132.5
+Q 138.3 129.9, 139.6 128.5
+Q 140.9 127.1, 143.2 127.1
+Q 145.6 127.1, 146.9 128.5
+Q 148.1 129.9, 148.1 132.5
+Q 148.1 135.1, 146.8 136.5
+Q 145.6 138.0, 143.2 138.0
+Q 140.9 138.0, 139.6 136.5
+Q 138.3 135.1, 138.3 132.5
+M 143.2 136.8
+Q 144.9 136.8, 145.7 135.7
+Q 146.6 134.6, 146.6 132.5
+Q 146.6 130.4, 145.7 129.3
+Q 144.9 128.3, 143.2 128.3
+Q 141.6 128.3, 140.7 129.3
+Q 139.8 130.4, 139.8 132.5
+Q 139.8 134.6, 140.7 135.7
+Q 141.6 136.8, 143.2 136.8
+' fill='#000000'/>
+<path class='atom-14' d='M 149.8 127.2
+L 151.2 127.2
+L 151.2 131.7
+L 156.7 131.7
+L 156.7 127.2
+L 158.1 127.2
+L 158.1 137.8
+L 156.7 137.8
+L 156.7 132.9
+L 151.2 132.9
+L 151.2 137.8
+L 149.8 137.8
+L 149.8 127.2
+' fill='#000000'/>
+</svg>
+<svg x="205" y="0" width="175" height="138" viewBox="0 0 190 150">
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 148.3,12.0 L 136.1,49.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 136.1,49.5 L 159.3,81.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 133.8,56.5 L 152.0,81.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 159.3,81.5 L 142.6,104.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 128.9,111.1 L 98.5,101.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 98.5,101.2 L 64.3,120.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 92.6,97.8 L 64.3,114.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 64.3,120.9 L 30.1,101.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 30.1,101.1 L 30.2,61.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 36.1,97.7 L 36.1,65.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 30.2,61.6 L 64.4,41.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 64.4,41.9 L 98.5,61.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 64.4,48.8 L 92.6,65.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-9 atom-1' d='M 98.5,61.7 L 136.1,49.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-9 atom-4' d='M 98.5,61.7 L 98.5,101.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 158.1,79.9 L 159.3,81.5 L 158.4,82.6' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 66.0,119.9 L 64.3,120.9 L 62.6,119.9' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 31.8,102.1 L 30.1,101.1 L 30.1,99.2' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 30.2,63.6 L 30.2,61.6 L 31.9,60.7' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 62.7,42.9 L 64.4,41.9 L 66.1,42.9' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-3' d='M 132.6 105.7
+L 137.7 113.9
+Q 138.2 114.7, 139.0 116.1
+Q 139.8 117.6, 139.8 117.7
+L 139.8 105.7
+L 141.9 105.7
+L 141.9 121.1
+L 139.8 121.1
+L 134.4 112.2
+Q 133.7 111.1, 133.1 110.0
+Q 132.4 108.8, 132.2 108.4
+L 132.2 121.1
+L 130.2 121.1
+L 130.2 105.7
+L 132.6 105.7
+' fill='#000000'/>
+<path class='atom-3' d='M 130.0 122.6
+L 132.1 122.6
+L 132.1 129.2
+L 140.0 129.2
+L 140.0 122.6
+L 142.1 122.6
+L 142.1 138.0
+L 140.0 138.0
+L 140.0 130.9
+L 132.1 130.9
+L 132.1 138.0
+L 130.0 138.0
+L 130.0 122.6
+' fill='#000000'/>
+</svg>
+<g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M172 68H202" marker-end="url(#c1)"/><path d="M292 186V212" marker-end="url(#c1)"/></g><text stroke="none" x="88" y="150" text-anchor="middle" style="font-size:13px" fill="currentColor">トリプトファン</text><text stroke="none" x="292" y="150" text-anchor="middle" style="font-size:13px" fill="currentColor">スカトール（便臭）</text><text stroke="none" x="292" y="172" text-anchor="start" style="font-size:1px" fill="currentColor"></text><text stroke="none" x="292" y="176" text-anchor="middle" style="font-size:14px" fill="currentColor">＋ CO₂ ＋ NH₃</text><svg x="205" y="214" width="175" height="138" viewBox="0 0 190 150">
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 174.2,109.7 L 174.2,61.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 166.9,105.5 L 166.9,65.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 174.2,61.1 L 132.0,36.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 132.0,36.9 L 90.0,61.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 132.1,45.3 L 97.3,65.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 90.0,61.2 L 52.5,49.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 35.7,57.3 L 15.2,85.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 15.2,85.6 L 43.8,124.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 24.2,85.6 L 46.6,116.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 43.8,124.9 L 90.0,109.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 90.0,109.8 L 132.1,134.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 97.3,105.6 L 132.1,125.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-0' d='M 132.1,134.1 L 174.2,109.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-7 atom-3' d='M 90.0,109.8 L 90.0,61.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 174.2,107.3 L 174.2,109.7 L 172.1,111.0' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 174.2,63.6 L 174.2,61.1 L 172.1,59.9' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 134.2,38.1 L 132.0,36.9 L 129.9,38.1' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 16.2,84.1 L 15.2,85.6 L 16.6,87.5' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 42.4,122.9 L 43.8,124.9 L 46.1,124.1' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 130.0,132.9 L 132.1,134.1 L 134.2,132.9' style='fill:none;stroke:#000000;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-4' d='M 39.6 36.7
+L 45.8 46.8
+Q 46.4 47.8, 47.4 49.6
+Q 48.4 51.3, 48.4 51.5
+L 48.4 36.7
+L 50.9 36.7
+L 50.9 55.7
+L 48.3 55.7
+L 41.7 44.7
+Q 40.9 43.4, 40.1 42.0
+Q 39.3 40.5, 39.0 40.0
+L 39.0 55.7
+L 36.6 55.7
+L 36.6 36.7
+L 39.6 36.7
+' fill='#000000'/>
+<path class='atom-4' d='M 36.3 15.9
+L 38.9 15.9
+L 38.9 24.0
+L 48.6 24.0
+L 48.6 15.9
+L 51.1 15.9
+L 51.1 34.9
+L 48.6 34.9
+L 48.6 26.1
+L 38.9 26.1
+L 38.9 34.9
+L 36.3 34.9
+L 36.3 15.9
+' fill='#000000'/>
+</svg>
+<text stroke="none" x="292" y="364" text-anchor="middle" style="font-size:13px" fill="currentColor">インドール</text></svg>
+    <p><b>④ 含硫アミノ酸の分解</b></p>
+    <svg class="fig" viewBox="0 0 400 170" role="img" aria-label="含硫アミノ酸の分解。システインがエチルメルカプタンまたは硫化水素（硫黄臭）になる" style="max-width:420px"><defs><marker id="d1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6"><text stroke="none" x="4" y="96" text-anchor="start" style="font-size:14px" fill="currentColor">HSH₂C–CH–COOH</text><path d="M58 104V110"/><text stroke="none" x="58" y="124" text-anchor="middle" style="font-size:14px" fill="currentColor">NH₂</text><path d="M120 88L156 54" marker-end="url(#d1)"/><path d="M120 100L156 134" marker-end="url(#d1)"/></g><text stroke="none" x="4" y="150" text-anchor="start" style="font-size:13px" fill="currentColor">システイン</text><text stroke="none" x="162" y="56" text-anchor="start" style="font-size:14px" fill="currentColor">CH₃CH₂SH ＋ NH₃ ＋ CO₂</text><text stroke="none" x="162" y="76" text-anchor="start" style="font-size:13px" fill="currentColor">エチルメルカプタン</text><text stroke="none" x="162" y="136" text-anchor="start" style="font-size:13px" fill="currentColor">H₂S ＋ HOH₂C–CH–COOH ＋ NH₃</text><text stroke="none" x="162" y="156" text-anchor="start" style="font-size:13px" fill="currentColor">硫化水素（硫黄臭）</text></svg>
+    <p><b>⑤ トリメチルアミンオキシドの還元</b></p>
+    <svg class="fig" viewBox="0 0 360 172" role="img" aria-label="トリメチルアミンオキシドの還元。トリメチルアミンオキシド還元酵素によりトリメチルアミン（魚の腐敗臭の原因）になる" style="max-width:400px"><defs><marker id="e1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6"><text stroke="none" x="10" y="76" text-anchor="start" style="font-size:15px" fill="currentColor">H₃C</text><path d="M38 70H58"/><text stroke="none" x="66" y="76" text-anchor="middle" style="font-size:15px" fill="currentColor">N</text><path d="M74 70H98" marker-end="url(#e1)"/><text stroke="none" x="108" y="76" text-anchor="start" style="font-size:15px" fill="currentColor">O</text><text stroke="none" x="66" y="32" text-anchor="middle" style="font-size:15px" fill="currentColor">CH₃</text><path d="M66 38V58"/><text stroke="none" x="66" y="118" text-anchor="middle" style="font-size:15px" fill="currentColor">CH₃</text><path d="M66 82V102"/><path d="M140 70H200" marker-end="url(#e1)"/></g><text stroke="none" x="170" y="50" text-anchor="middle" style="font-size:10px" fill="currentColor">トリメチルアミン</text><text stroke="none" x="170" y="62" text-anchor="middle" style="font-size:10px" fill="currentColor">オキシド還元酵素</text><text stroke="none" x="228" y="76" text-anchor="start" style="font-size:15px" fill="currentColor">H₃C</text><text stroke="none" x="296" y="76" text-anchor="middle" style="font-size:15px" fill="currentColor">N</text><text stroke="none" x="296" y="32" text-anchor="middle" style="font-size:15px" fill="currentColor">CH₃</text><text stroke="none" x="296" y="118" text-anchor="middle" style="font-size:15px" fill="currentColor">CH₃</text><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M256 70H286"/><path d="M296 38V58"/><path d="M296 82V102"/></g><text stroke="none" x="80" y="146" text-anchor="middle" style="font-size:12px" fill="currentColor">トリメチルアミンオキシド</text><text stroke="none" x="290" y="146" text-anchor="middle" style="font-size:12px" fill="currentColor">トリメチルアミン</text><text stroke="none" x="290" y="162" text-anchor="middle" style="font-size:12px" fill="currentColor">（魚の腐敗臭の原因）</text></svg></section>
+    <section class="panel"><h3>〇 識別法</h3>
+    <p><b>ヒスタミンの測定</b><br>トリメチルアミンの測定<br>生菌数の測定</p></section>` },
 ];
 const AFG_LESSONS = [
   { id:'2-1', t:'抗真菌薬の作用点', sub:'細胞壁・細胞膜（エルゴステロール）・細胞質', plan:['afg','afg','afg','afg','afg'], body:()=>`
