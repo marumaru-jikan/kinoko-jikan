@@ -1320,7 +1320,37 @@ const SOM1_LESSONS = [
   { id:'1-2', t:'局所麻酔薬②', wip:true, plan:[], body:()=>'' }
 ];
 const SOM2_LESSONS = [
-  { id:'2-1', t:'骨格筋弛緩薬', wip:true, plan:[], body:()=>'' },
+  { id:'2-1', t:'骨格筋弛緩薬', sub:'ボツリヌス毒素・競合性・非競合性・ダントロレン', plan:['skm','skm','skm','skm','skm'], body:()=>`
+    <section class="panel"><h3>〇 骨格筋弛緩薬</h3>
+    <p>神経筋接合部に作用して<b>AChによる興奮伝達を遮断</b>したり、骨格筋の<b>興奮－収縮連関を抑制</b>することによって骨格筋を弛緩させる薬である。</p>
+    <p>麻酔薬との併用や、脱臼整復時の筋弛緩、著しい痙れんを伴う痙性麻痺などに用いられる。</p></section>
+
+    <section class="panel"><h3>〇 筋肉の種類</h3>
+    <svg class="fig" viewBox="0 0 420 140" style="max-width:420px" role="img" aria-label="筋肉の種類"><g fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="3" width="414" height="134" rx="3" stroke-width="1" stroke="#8a97a8"/><text x="24" y="86" text-anchor="middle" stroke="none" style="font-size:12px;fill:currentColor;">筋</text><path d="M36 82H50M50 50V114M50 50H64M50 114H64"/><text x="66" y="54" text-anchor="start" stroke="none" style="font-size:12px;fill:currentColor;">横紋筋</text><path d="M112 50H124M124 28V76M124 28H138M124 76H138"/><text x="140" y="32" text-anchor="start" stroke="none" style="font-size:11px;fill:currentColor;"><tspan style="font-weight:700">骨格筋</tspan>：運動神経支配、随意筋、</text><text x="140" y="47" text-anchor="start" stroke="none" style="font-size:11px;fill:currentColor;">筋小胞体が発達</text><text x="140" y="80" text-anchor="start" stroke="none" style="font-size:12px;fill:currentColor;">心筋</text><text x="66" y="118" text-anchor="start" stroke="none" style="font-size:11.5px;fill:currentColor;">平滑筋（例：血管、気管支など）</text><path d="M258 76Q262 76 262 82V94Q262 99 266 99Q262 99 262 104V112Q262 118 258 118" stroke-width="1.2"/><text x="272" y="95" text-anchor="start" stroke="none" style="font-size:11px;fill:currentColor;">自律神経支配、不随意筋、</text><text x="272" y="110" text-anchor="start" stroke="none" style="font-size:11px;fill:currentColor;">筋小胞体が未発達</text></g></svg></section>
+
+    <section class="panel"><h3>〇 作用機序</h3>
+    <svg class="fig" viewBox="0 0 430 420" style="max-width:430px" role="img" aria-label="骨格筋弛緩薬の作用機序"><defs><marker id="sk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.5"><text x="140" y="38" text-anchor="middle" stroke="none" style="font-size:12px;fill:currentColor;font-weight:700;">刺激</text><rect x="116" y="22" width="48" height="22" rx="8" fill="none" stroke-width="1.2" stroke-dasharray="3 2"/><path d="M132 46V110M172 46V104" /><path d="M152 50V92" marker-end="url(#sk)" stroke-width="1.2"/><path d="M176 66h18M176 72h18" stroke-width="2"/><text x="206" y="76" text-anchor="start" stroke="none" style="font-size:11px;fill:currentColor;">Na⁺</text><rect x="280.0" y="43" width="100" height="18" rx="9" fill="#f4c3d6" stroke="none"/><text x="330" y="56" text-anchor="middle" stroke="none" style="font-size:10.5px;fill:#8a1f3a;">テトロドトキシン</text><path d="M280 56L200 66M199.3 60.0L200.7 72.0" stroke-width="1.3"/><path d="M132 110C100 118 88 150 112 172C130 190 178 190 198 172C220 150 208 120 172 104"/><circle cx="122" cy="148" r="11"/><circle cx="118" cy="144" r="1.6" fill="currentColor" stroke="none"/><circle cx="125" cy="145" r="1.6" fill="currentColor" stroke="none"/><circle cx="120" cy="151" r="1.6" fill="currentColor" stroke="none"/><circle cx="126" cy="152" r="1.6" fill="currentColor" stroke="none"/><circle cx="116" cy="150" r="1.6" fill="currentColor" stroke="none"/><path d="M136 152L150 160" marker-end="url(#sk)" stroke-width="1.2"/><path d="M196 142h24M196 148h24" stroke-width="2"/><path d="M252 144H224" marker-end="url(#sk)" stroke-width="1.2"/><text x="268" y="148" text-anchor="start" stroke="none" style="font-size:11px;fill:currentColor;">Ca²⁺</text><circle cx="150" cy="200" r="2.2" fill="currentColor" stroke="none"/><circle cx="164" cy="206" r="2.2" fill="currentColor" stroke="none"/><circle cx="176" cy="198" r="2.2" fill="currentColor" stroke="none"/><circle cx="156" cy="212" r="2.2" fill="currentColor" stroke="none"/><circle cx="170" cy="216" r="2.2" fill="currentColor" stroke="none"/><rect x="20.0" y="103" width="84" height="18" rx="9" fill="#f4c3d6" stroke="none"/><text x="62" y="116" text-anchor="middle" stroke="none" style="font-size:10.5px;fill:#8a1f3a;">ボツリヌス毒素</text><path d="M104 118L132 146M127.8 150.2L136.2 141.8" stroke-width="1.3"/><path d="M222 224a9 9 0 1 1 6 8l-6-4z" fill="none" stroke-width="1.2"/><text x="210" y="248" text-anchor="start" stroke="none" style="font-size:11px;fill:currentColor;">AChE</text><path d="M20 268H236M262 268H412"/><rect x="238" y="262" width="22" height="12" rx="2" fill="currentColor" fill-opacity=".8"/><text x="249" y="292" text-anchor="middle" stroke="none" style="font-size:11px;fill:currentColor;">N<tspan style="font-size:8px" dy="2">M</tspan><tspan dy="-2">受容体</tspan></text><rect x="16.0" y="239" width="108" height="18" rx="9" fill="#f4c3d6" stroke="none"/><text x="70" y="252" text-anchor="middle" stroke="none" style="font-size:10.5px;fill:#8a1f3a;">非競合性筋弛緩薬</text><path d="M124 252L236 264M235.4 270.0L236.6 258.0" stroke-width="1.3"/><rect x="312.0" y="239" width="96" height="18" rx="9" fill="#f4c3d6" stroke="none"/><text x="360" y="252" text-anchor="middle" stroke="none" style="font-size:10.5px;fill:#8a1f3a;">競合性筋弛緩薬</text><path d="M312 252L262 264M260.6 258.2L263.4 269.8" stroke-width="1.3"/><text x="70" y="292" text-anchor="middle" stroke="none" style="font-size:12px;fill:currentColor;">骨格筋</text><path d="M120 306c-30 0-34 22-6 26c16 3 40-2 52-10c8-8-20-16-46-16z" fill="none"/><text x="142" y="320" text-anchor="middle" stroke="none" style="font-size:10.5px;fill:currentColor;">Ca²⁺</text><text x="60" y="342" text-anchor="middle" stroke="none" style="font-size:11px;fill:currentColor;">筋小胞体</text><path d="M190 322C214 320 220 330 218 348" marker-end="url(#sk)" stroke-width="1.2"/><rect x="291.0" y="319" width="78" height="18" rx="9" fill="#f4c3d6" stroke="none"/><text x="330" y="332" text-anchor="middle" stroke="none" style="font-size:10.5px;fill:#8a1f3a;">ダントロレン</text><path d="M290 334L226 326M226.7 320.0L225.3 332.0" stroke-width="1.3"/><path d="M96 356H350" stroke-width="1"/><path d="M96 366H350" stroke-width="1"/><path d="M96 376H350" stroke-width="1"/><path d="M150 354V378M210 354V378M270 354V378" stroke-width="2"/><path d="M160 360H194M160 372H194" stroke-width="3.5"/><path d="M222 360H256M222 372H256" stroke-width="3.5"/><path d="M282 360H316M282 372H316" stroke-width="3.5"/><path d="M76 394H98" marker-end="url(#sk)" stroke-width="1.3"/><path d="M366 394H344" marker-end="url(#sk)" stroke-width="1.3"/><rect x="168" y="382" width="154" height="24" rx="6" stroke-width="1.2" stroke-dasharray="3 2"/><text x="245" y="399" text-anchor="middle" stroke="none" style="font-size:12px;fill:currentColor;font-weight:700;">収縮</text></g></svg>
+    <p class="small muted">※テトロドトキシン：Na⁺チャネルを阻害 → ACh放出を阻害</p></section>
+
+    <section class="panel"><h3>① ボツリヌス毒素</h3>
+    <p><b>作用機序</b>：神経終末の小胞からの<b>ACh放出を阻害</b>する。</p>
+    <p>・<span class="dg">A型ボツリヌス毒素</span><br>・<span class="dg">B型ボツリヌス毒素</span></p></section>
+
+    <section class="panel"><h3>② 競合性筋弛緩薬</h3>
+    <p><b>作用機序</b>：AChと<b>競合的にN<sub>M</sub>受容体と結合</b>し、興奮伝達を遮断する。</p>
+    <p>・<span class="dg">パン<u>クロニウム</u></span><br>・<span class="dg">ロ<u>クロニウム</u></span><br>・<span class="dg">ベ<u>クロニウム</u></span><br>・<span class="dg">ツボクラリン</span></p>
+    <p class="small muted">競合性筋弛緩薬の拮抗薬は<span class="dg">スガマデクス</span>。</p>
+    <h3 style="margin-top:14px">〇 覚え方</h3>
+    <img class="goro-img" src="goro/kyogo.png" alt="今日も僕らは苦労人（競合性筋弛緩薬・NM・ツボクラリン・〜クロニウム）"></section>
+
+    <section class="panel"><h3>③ 非競合性（脱分極性）筋弛緩薬</h3>
+    <p><b>作用機序</b>：N<sub>M</sub>受容体を<b>不活性化</b>する。</p>
+    <p>・<span class="dg">スキサメトニウム</span><br><span class="small muted">※血中ChEによって不活性化される。</span></p></section>
+
+    <section class="panel"><h3>④ ダントロレン</h3>
+    <p><b>作用機序</b>：筋小胞体膜の<b>リアノジン受容体に結合</b>して、筋小胞体からの<b>Ca²⁺放出を阻害</b>し、筋収縮を抑制する。</p>
+    <p>・<span class="dg">ダントロレン</span></p></section>
+  ` },
   { id:'2-2', t:'末梢性筋弛緩薬', wip:true, plan:[], body:()=>'' },
   { id:'2-3', t:'中枢性筋弛緩薬', wip:true, plan:[], body:()=>'' }
 ];
@@ -4128,6 +4158,20 @@ Object.assign(POOL, {
     ['前線性逆転','前線性逆転の成因は？','寒気団が暖気団の下に入り込む',['暖気団が寒気団の下に入り込む','盆地への冷気の流入','夜間の放射冷却'],'寒気が下、暖気が上になる'],
     ['拡散','実際の気温減率が乾燥断熱減率より大きいときの大気は？','不安定（汚染は生じにくい）',['安定（汚染は生じやすい）','安定（汚染は生じにくい）','不安定（汚染は生じやすい）'],'空気の上下の動きが促進され拡散が大きい'],
     ['拡散','逆転層内もしくはその下部で発生した汚染物質はどうなるか？','逆転層の内部または下層に滞留・蓄積する',['上空へ速やかに拡散する','逆転層を突き抜けて上昇する','分解されて消える'],'大気が極めて安定なため'],
+  ],
+  skm:[
+    ['骨格筋弛緩薬','骨格筋弛緩薬の作用部位は？','神経筋接合部（AChによる興奮伝達の遮断）や興奮－収縮連関',['自律神経節','大脳皮質運動野','脊髄後角'],'AChの興奮伝達を遮断、または興奮－収縮連関を抑制して骨格筋を弛緩'],
+    ['筋肉','骨格筋の特徴として正しいものは？','運動神経支配で随意筋、筋小胞体が発達している',['自律神経支配で不随意筋','筋小胞体が未発達','平滑筋に分類される'],'心筋・平滑筋は自律神経支配、不随意筋、筋小胞体が未発達'],
+    ['筋肉','自律神経支配で不随意筋、筋小胞体が未発達な筋は？','心筋と平滑筋',['骨格筋と心筋','骨格筋のみ','骨格筋と平滑筋'],'骨格筋は運動神経支配'],
+    ['テトロドトキシン','テトロドトキシンの作用は？','Na⁺チャネルを阻害し、ACh放出を阻害する',['Ca²⁺放出を阻害する','NM受容体に競合的に結合する','AChEを阻害する'],'神経の興奮伝導を遮断'],
+    ['ボツリヌス毒素','ボツリヌス毒素の作用機序は？','神経終末からのACh放出を阻害する',['NM受容体を不活性化する','リアノジン受容体に結合する','AChEを阻害する'],'A型・B型がある'],
+    ['競合性','競合性筋弛緩薬の作用機序は？','AChと競合的にNM受容体と結合する',['NM受容体を不活性化（脱分極）する','Ca²⁺放出を阻害する','ACh放出を阻害する'],'興奮伝達を遮断'],
+    ['競合性','競合性筋弛緩薬はどれか？','ロクロニウム',['スキサメトニウム','ダントロレン','スガマデクス'],'覚え方「今日も僕らは苦労人」：〜クロニウム'],
+    ['競合性','競合性筋弛緩薬に含まれないものは？','スキサメトニウム',['パンクロニウム','ベクロニウム','ツボクラリン'],'スキサメトニウムは非競合性（脱分極性）'],
+    ['競合性','競合性筋弛緩薬の拮抗薬は？','スガマデクス',['ネオスチグミン','ダントロレン','フルマゼニル'],'スガマデクスは筋弛緩状態を回復させる'],
+    ['非競合性','非競合性（脱分極性）筋弛緩薬は？','スキサメトニウム',['パンクロニウム','ダントロレン','ツボクラリン'],'NM受容体を不活性化する'],
+    ['非競合性','スキサメトニウムの代謝は？','血中ChEによって不活性化される',['腎でそのまま排泄される','肝代謝のみ','AChEで不活性化される'],'ChE活性が低いと作用が遷延する'],
+    ['ダントロレン','ダントロレンの作用機序は？','筋小胞体のリアノジン受容体に結合し、Ca²⁺放出を阻害する',['NM受容体に競合的に結合する','ACh放出を阻害する','Na⁺チャネルを阻害する'],'筋収縮を抑制する'],
   ],
   lpro:[
     ['前立腺の検査','直腸診で石様硬・表面不整の前立腺を触れたら疑うのは？','前立腺がん',['前立腺肥大症','前立腺炎','膀胱炎'],'肥大症は弾性硬・表面平滑'],
